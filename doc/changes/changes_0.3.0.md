@@ -80,15 +80,8 @@ This release fixes vulnerabilities by updating dependencies:
 | virtualenv | PYSEC-2026-4386 | 21.7.4 | 21.14.2 |
 | virtualenv | PYSEC-2026-4387 | 21.7.4 | 21.14.2 |
 
-## Bugfixes
-
-* #10: Threading blocks at python exit
-* Setup logic was wrong in one of tests.
-
 ## Refactorings
 
-* #10: Threading blocks at python exit
-* Setup logic was wrong in one of tests.
 * Removed support for Python < 3.11.5 and update exasol-toolbox to 14.0.1
 * #28: Switched to Trusted Publishing
 

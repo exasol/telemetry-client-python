@@ -4,7 +4,7 @@
 
 Fix of threading block at the process exit. Fixes `setup()` logic of reconfiguration (semi-private API).
 
-## Bugs
+## Bugfixes
 
-- #10: Threading blocks at python exit
-- Setup logic was wrong in one of tests.
+* #10: Threading blocks at python exit
+* Setup logic was wrong in one of tests.
