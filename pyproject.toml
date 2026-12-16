@@ -21,7 +21,6 @@ dependencies = [
     "requests>=2.33.0,<3",
     "urllib3>=2.6.3,<3",
 ]
-# dynamic = ["dependencies"]
 
 [dependency-groups]
 dev = [
